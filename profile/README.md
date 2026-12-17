@@ -4,6 +4,23 @@ Bienvenido/a al espacio de ingeniería de **Acciona Energía**. Aquí construimo
 
 Nuestro objetivo es sencillo: desarrollar tecnología fiable, segura y sostenible que acompañe la transición energética.
 
+## Listado de equipos
+
+| Team | Proyecto (descripcion del team) | Repositorios |
+|---|---|---|
+| `ene_APM0002858` | Production Portal Web | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0002858/repositories) |
+| `ene_APM0003535` | Azure API Management AE | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003535/repositories) |
+| `ene_APM0003642` | Repositorios del Framework DevOps de Acciona Energia | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003642/repositories) |
+| `ene_APM0003812` | POLARIS - m360 | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003812/repositories) |
+| `ene_APM0003815` | Conjunto de librerías .net (abierto a otros lenguajes) generadas por desarrollo y arquitectura AE transversales a proyectos, para apoyo y estandarizacion de los desarrollos | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003815/repositories) |
+| `ene_APM0003825` | POLARIS - Facturador | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003825/repositories) |
+| `ene_APM0003826` | POLARIS - Veeam | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003826/repositories) |
+| `ene_APM0003827` | POLARIS - Patching | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003827/repositories) |
+| `ene_APM0003840` | POLARIS - AWX | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003840/repositories) |
+| `ene_APM0003844` | Polaris - Autoapagados | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003844/repositories) |
+| `ene_APM0009642` | Pruebas Ruben | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0009642/repositories) |
+| `ene_APM0009643` | Backup Demo | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0009643/repositories) |
+| `ene_APM0009645` | Pruebas Ruben | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0009645/repositories) |
 ---
 
 ## Qué encontrarás aquí
