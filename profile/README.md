@@ -14,8 +14,6 @@ Nuestro objetivo es sencillo: desarrollar tecnología fiable, segura y sostenibl
 | `ene_APM0003812` | POLARIS - m360 | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003812/repositories) |
 | `ene_APM0003815` | Conjunto de librerías .net (abierto a otros lenguajes) generadas por desarrollo y arquitectura AE transversales a proyectos, para apoyo y estandarizacion de los desarrollos | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003815/repositories) |
 | `ene_APM0003825` | POLARIS - Facturador | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003825/repositories) |
-| `ene_APM0003826` | POLARIS - Veeam | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003826/repositories) |
-| `ene_APM0003827` | POLARIS - Patching | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003827/repositories) |
 | `ene_APM0003840` | POLARIS - AWX | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003840/repositories) |
 | `ene_APM0003844` | Polaris - Autoapagados | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0003844/repositories) |
 | `ene_APM0009642` | Pruebas Ruben | [Ver repositorios](https://github.com/orgs/accionaenergia/teams/ene_apm0009642/repositories) |
